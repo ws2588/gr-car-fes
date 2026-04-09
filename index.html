@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>GR CAR FES</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/logo/logo1.svg">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=WDXL+Lubrifont+JP+N&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="loading-screen">
+        <div class="loading-content">
+            <div class="wave">
+                <div class="bar-item"></div>
+                <div class="bar-item"></div>
+                <div class="bar-item"></div>
+                <div class="bar-item"></div>
+                <div class="bar-item"></div>
+            </div>
+            <div class="text-sequence-loader-preview" id="myTextLoader"></div>
+        </div>
+    </div>
+
+    <header>
+        <h1 class="header-logo">
+            <a href="index.html" class="pc-header-logo"><img src="img/logo/logo1.svg" alt="ロゴ画像"></a>
+            <a href="index.html" class="sp-header-logo"><img src="img/logo/logo2.svg" alt="ロゴ画像"></a>
+        </h1>
+
+        <nav class="header-nav">
+            <ul class="header-menu-ul">
+                <li><a href="index.html"><img class="humberger-logo" src="img/logo/logo1.svg" alt="ロゴ写真"></a></li>
+                <li><a href="#main">メインプログラム</a></li>
+                <li><a href="#howtoenjoy">スケジュール</a></li>
+                <li><a href="#kid">キッズ</a></li>
+                <li><a href="#localfood">地元グルメ</a></li>
+                <li><a href="#kitchencar">キッチンカー</a></li>
+                <li><a href="#night">後夜祭</a></li>
+                <li><a href="#map">マップ</a></li>
+                <li><a href="#access">アクセス</a></li>
+                <li><a href="faq.html">よくある質問</a></li>
+                <li><a href="#sns">SNS</a></li>
+                <li><a href="#partner">協力・協賛</a></li>
+            </ul>
+        </nav>
+
+        <div class="mask"></div>
+
+        <div class="toggle-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </header>
+
+    <main>
+        <!-- メインビジュアル -->
+        <section class="hero-section">
+            <ul class="hero-slider" aria-hidden="true">
+                <li class="slider-item" style="background-image: url('img/mv/pc/mv1.jpg');"></li>
+                <li class="slider-item" style="background-image: url('img/mv/pc/mv2.jpg');"></li>
+                <li class="slider-item" style="background-image: url('img/mv/pc/mv3.jpg');"></li>
+                <li class="slider-item" style="background-image: url('img/mv/pc/mv4.jpg');"></li>
+                <li class="slider-item" style="background-image: url('img/mv/pc/mv5.jpg');"></li>
+            </ul>
+
+            <div class="hero-content">
+                <p class="badge">日本<br><span class="mv-badge-big">最大</span>級</p>
+                <div class="mv-hero-content-family-text">
+                    <h2 class="main-copy">
+                        <span class="em-red">家族</span>でカーイベントを<br>
+                        <span class="em-red">楽</span>しみつくそう！！
+                    </h2>
+
+                    <p class="sub-text">
+                        「車 &times; 食 &times; 地域 &times; 体験」でつながる<br>
+                        家族の特別な一日に。
+                    </p>
+                </div>
+
+                <div class="mv-contact-badge pc-only">
+                    <a href="#" class="round-button">
+                        <p class="text-top">お問い合わせは</p>
+                        <p class="text-large">LINE<small>まで</small></p>
+
+                        <div class="contact-background" aria-hidden="true">
+                            <div class="arrow-container">
+                                <span class="clipped-arrow"></span>
+                                <span class="clipped-arrow"></span>
+                                <span class="clipped-arrow"></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="main" class="mainprogram wrapper">
+            <h3 class="section-title">メインプログラム</h3>
+            <h4 class="section-subtitle">大迫力のGRヤリスカー100台展示から<br class="br-subtitle-768">プロの技術と知識を直接学べる貴重な体験まで</h4>
+
+            <details class="mainprogram-item">
+                <summary class="mainprogram-item-summary">
+                    <div class="mainprogram-heading-outer">
+                        <h4 class="mainprogram-item-heading">GRヤリスカー100台展示</h4>
+                        <img class="mainprogram-heading-number" src="img/main/main-icon/main-number1.svg" alt="番号の写真">
+                    </div>
+                    <div class="mainprogram-pct"><img src="img/main/main-img/main1.jpg" alt="写真"></div>
+                </summary>
+                <div class="mainprogram-content">
+                    <p>日本最大級のスケールで展開される本イベントの象徴、それが「GRヤリス100台展示」です。</p>
+                    <p>モータースポーツの現場で磨き上げられたパフォーマンスを誇るGRヤリスが一堂に集結し、圧巻のビジュアルとともに来場者を迎えます！圧倒的な台数が並ぶ光景は、単なる展示を超えた“体験型アート”とも言える空間を創出し、クルマ好きはもちろん、ファミリーや初めて訪れる方にも強烈なインパクトを与えます。
+                    </p>
+                    <p>さらに、フォトスポットとしても楽しめるレイアウトにより、思わずシェアしたくなる瞬間が、あちこちに。ただ“見る”だけじゃ終わらない。心で感じて、カメラに収めて、みんなと共有したくなる。そんな没入型の展示体験が、ここにすべて詰まっています。推しの選手やクルマを見つけよう！
+                    </p>
+                </div>
+            </details>
+
+            <details class="mainprogram-item">
+                <summary class="mainprogram-item-summary">
+                    <div class="mainprogram-heading-outer">
+                        <h4 class="mainprogram-item-heading">GRヤリス乗車体験</h4>
+                        <img class="mainprogram-heading-number" src="img/main/main-icon/main-number2.svg" alt="番号の写真">
+                    </div>
+                    <div class="mainprogram-pct"><img src="img/main/main-img/main2.jpg" alt="写真"></div>
+                </summary>
+                <div class="mainprogram-content">
+                    <p>イベントの中でも圧倒的な人気を誇るのが、実際の走りを体で感じることができる「乗車体験」です。</p>
+                    <p>GR車両の持つ圧倒的な加速力、安定したコーナリング性能、そしてドライバーの意図に忠実に応える操作性。そのすべてを、同乗というかたちでダイレクトに体感できます！普段の街乗りでは決して味わえない“限界域の走り”は、まさに非日常そのもの。
+                    </p>
+                    <p>また、運転を担当するのは経験豊富なプロドライバー。安全管理のもとで行われるため、初めての方やファミリーでも安心して参加可能です。単なるアトラクションではなく、「クルマの本当の魅力とは何か」を体で理解できる貴重な機会となっています。
+                    </p>
+                </div>
+            </details>
+
+            <details class="mainprogram-item">
+                <summary class="mainprogram-item-summary">
+                    <div class="mainprogram-heading-outer">
+                        <h4 class="mainprogram-item-heading">プロ選手のトークショー</h4>
+                        <img class="mainprogram-heading-number" src="img/main/main-icon/main-number3.svg" alt="番号の写真">
+                    </div>
+                    <div class="mainprogram-pct"><img src="img/main/main-img/main3.jpg" alt="写真"></div>
+                </summary>
+                <div class="mainprogram-content">
+                    <p>トップレベルのモータースポーツの世界に触れることができる「プロ選手のトークショー」です。</p>
+                    <p>第一線で活躍するドライバーたちが登壇し、ここでしか聞けないリアルなエピソードを語ります。レース中の駆け引きや極限状態での判断、勝敗を分ける一瞬の決断など、映像や結果だけでは知ることのできない“裏側”が明かされる貴重な時間です！
+                    </p>
+                    <p class="mainprogram-item-text3">
+                        さらに、車両開発に関するこだわりや、日々のトレーニング、レースに挑むメンタルなど、プロならではの視点で語られる内容は、クルマ好きだけでなく多くの人にとって刺激となること間違いなし。</p>
+                    <p>子どもたちにとっては憧れの存在と直接触れ合える機会となり、大人にとっても新たな発見や感動を得られる場となるでしょう。</p>
+                </div>
+            </details>
+
+        </section>
+
+        <section id="howtoenjoy" class="howtoenjoy wrapper">
+            <h3 class="section-title">イベントの楽しみ方</h3>
+            <h4 class="section-subtitle">朝から夜まで、イベントと後夜祭で一日中楽しめます。<br>
+                HIPHOP盆踊りから花火大会まで、<br class="br-subtitle-500">家族で過ごせる時間が続きます。</h4>
+            <a href="schedule.html" class="howtoenjoy-btn">詳細</a>
+
+            <ol class="timetable-list">
+
+                <li class="timetable-item">
+                    <a href="#main">
+                        <figure class="icon-wrap">
+                            <img src="img/schedule/suchedule-icon/schedule1.svg" alt="アイコン" width="60" height="60">
+                        </figure>
+                    </a>
+
+                    <div class="line-dot"></div>
+                    <time datetime="09:00">9:00</time>
+                    <p class="description">乗車体験に参加</p>
+                </li>
+                <li class="timetable-item">
+                    <a href="#kid">
+                        <figure class="icon-wrap">
+                            <img src="img/schedule/suchedule-icon/schedule4.svg" alt="アイコン" width="60" height="60">
+                        </figure>
+                    </a>
+                    <div class="line-dot"></div>
+                    <time datetime="12:00">12:00</time>
+                    <p class="description">子供向けの
+                        <br>体験コーナーへ
+                    </p>
+                </li>
+                <li class="timetable-item">
+                    <a href="#localfood">
+                        <figure class="icon-wrap">
+                            <img src="img/schedule/suchedule-icon/schedule3.svg" alt="地域野菜" width="60" height="60">
+                        </figure>
+                    </a>
+
+                    <div class="line-dot"></div>
+                    <time datetime="16:00">16:00</time>
+                    <p class="description">地域コーナーで
+                        <br>野菜を購入
+                    </p>
+                </li>
+
+                <li class="timetable-item">
+                    <a href="#kitchencar">
+                        <figure class="icon-wrap">
+                            <img src="img/schedule/suchedule-icon/schedule2.svg" alt="アイコン" width="60" height="60">
+                        </figure>
+                    </a>
+
+                    <div class="line-dot"></div>
+                    <time datetime="18:00">18:00</time>
+                    <p class="description">夕食を求めて、<br>キッチンカーエリアへ</p>
+                </li>
+
+                <li class="timetable-item">
+                    <a href="#night">
+                        <figure class="icon-wrap">
+                            <img src="img/schedule/suchedule-icon/schedule5.svg" alt="アイコン" width="60" height="60">
+                        </figure>
+                    </a>
+                    <div class="line-dot"></div>
+                    <time datetime="12:00">20:00</time>
+                    <p class="description">HIPHOPの盆踊り後、<br>花火大会で一日を締める</p>
+                </li>
+            </ol>
+
+            <!-- ＝＝＝scroll＝＝＝ -->
+            <div class="scroll-container">
+                <p class="scroll-text">scroll</p>
+                <div class="scroll-line-wrapper">
+                    <span class="line-base"></span>
+                    <span class="line-active"></span>
+                    <div class="arrow-head">
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+            </div>
+            <!-- ＝＝＝＝＝＝ -->
+        </section>
+
+        <!-- キッズプログラム -->
+        <section id="kid" class="kidsprogram wrapper">
+            <h3 class="section-title">キッズプログラム</h3>
+            <h4 class="section-subtitle">遊びながら学び、夢中になれるキッズ体験エリア</h4>
+            <!-- タブ -->
+            <div class="tab-1">
+                <label>
+                    <input type="radio" name="tab-1" checked>
+                    ダンス
+                </label>
+                <div class="tab-text">
+                    <p class="tab-text-title">100人のダンススクール体験！</p>
+                    <p class="tab-text-subtitle">～ 大迫力のキッズステージを間近で体感 ～</p>
+                    <div class="tab-text-detail">
+                        <p>約100名のキッズダンサーが一堂に集結し、会場を一気に盛り上げるダンスパフォーマンスステージを開催します。日々のレッスンで磨き上げた技術と表現力を、全力で披露する子どもたちの姿は圧巻。その一瞬一瞬に込められた努力や想いが、観る人の心を強く揺さぶります。
+                        </p>
+                        <p>ジャンルも多彩で、ヒップホップやジャズ、ストリートなど、それぞれの個性がぶつかり合いながらも一体感のあるパフォーマンスを創り上げます。観客も自然と手拍子や歓声で参加し、会場全体がひとつになるライブ感はこのイベントならでは。
+                        </p>
+                        <p>モータースポーツのスピードと興奮に加え、子どもたちの純粋なエネルギーが融合することで、より記憶に残る体験へ。家族で楽しめる、感動と熱狂のステージをぜひ間近でご体感ください。</p>
+                    </div>
+                    <div class="tab-text-img">
+                        <img class="tab-text-img1" src="img/kids/kids-icon/dance.svg" alt="キッズプログラム画像">
+                        <img class="tab-text-img2" src="img/kids/kids-img/dance.jpg" alt="キッズプログラム画像">
+                    </div>
+                </div>
+
+                <label>
+                    <input type="radio" name="tab-1">
+                    木育体験
+                </label>
+                <div class="tab-text">
+                    <p class="tab-text-title">今だけの親子木育体験！</p>
+                    <p class="tab-text-subtitle">～ 遊んで学ぶ、木と自然のやさしい時間 ～</p>
+                    <div class="tab-text-detail">
+                        <p>木に触れ、遊び、学ぶことで、自然の大切さやものづくりの楽しさを体感できる木育体験コーナーです。会場では木のおもちゃ遊びや木工ワークショップを通じて、子どもたちの五感を刺激し、心と感性を豊かに育みます。
+                        </p>
+                        <p>木の香りや手触りといった自然ならではのぬくもりは、日常では得られない特別な体験。さらに、実際に木を使って作品をつくることで、創造力や集中力、そして完成したときの達成感を味わうことができます。
+                        </p>
+                        <p>また、森林の役割や環境保全についても、楽しみながら学べるのが魅力。親子で一緒に参加することで、学びと遊びがつながる貴重な時間に。未来につながる“自然との関わり方”を、体験を通して感じてみてください。
+                        </p>
+                    </div>
+                    <div class="tab-text-img">
+                        <img class="tab-text-img1" src="img/kids/kids-icon/wood.svg" alt="キッズプログラム画像">
+                        <img class="tab-text-img2" src="img/kids/kids-img/wood.jpg" alt="キッズプログラム画像">
+                    </div>
+                </div>
+
+                <label>
+                    <input type="radio" name="tab-1">
+                    けんだま
+                </label>
+                <div class="tab-text">
+                    <p class="tab-text-title">成功するまで挑戦けんだま！</p>
+                    <p class="tab-text-subtitle">～ できた！が増える夢中のチャレンジ体験 ～</p>
+                    <div class="tab-text-detail">
+                        <p>日本の伝統遊び「けんだま」を気軽に楽しめる体験コーナーです。シンプルながら奥深い技の数々に挑戦することで、集中力やバランス感覚を自然と養うことができます。初めての方でも安心して参加できるよう、基本から丁寧にレクチャー。
+                        </p>
+                        <p>成功と失敗を繰り返しながらコツをつかんでいくことで、自然と集中力やバランス感覚、継続力が養われていきます。世代を超えて一緒に楽しめる点も大きな魅力で、親子や友人同士で競い合うことで、会場には笑顔と歓声が広がります。
+                        </p>
+                        <p>成功したときの達成感は格別で、子どもから大人まで夢中になれる魅力があります。デジタルが主流の時代だからこそ、あえてアナログな遊びに触れることで得られる新しい発見と楽しさを、ぜひ体感してください。
+                        </p>
+                    </div>
+                    <div class="tab-text-img">
+                        <img class="tab-text-img1" src="img/kids/kids-icon/toy.svg" alt="キッズプログラム画像">
+                        <img class="tab-text-img2" src="img/kids/kids-img/toy.jpg" alt="キッズプログラム画像">
+                    </div>
+                </div>
+
+                <label>
+                    <input type="radio" name="tab-1">
+                    e-sports<br>体験
+                </label>
+                <div class="tab-text">
+                    <p class="tab-text-title">プロ気分のe-sports体験！</p>
+                    <p class="tab-text-subtitle">～ 本物さながらのレースをリアルに体感 ～</p>
+                    <div class="tab-text-detail">
+                        <p>最新のデジタル技術を駆使したe-sports体験会では、リアルとバーチャルが融合した新しいスポーツの世界を体感できます。高精度なシミュレーターを使い、まるで本物のレーシングドライバーになったかのような操作感とスピード感を味わえるのが魅力。
+                        </p>
+                        <p>ゲーム感覚で楽しみながらも、ライン取りやブレーキングなど本格的なドライビング要素にも触れることができます。初心者でも楽しめるアシスト機能から、上級者向けの本格セッティングまで幅広く対応しており、誰でも自分のレベルに合わせて挑戦できます。
+                        </p>
+                        <p>子どもたちは遊び感覚で夢中になり、大人は本格的なドライビングの奥深さに引き込まれるはず。未来のモータースポーツの形を体感できるこのエリアで、新しい「走る楽しさ」をぜひ味わってください。
+                        </p>
+                    </div>
+                    <div class="tab-text-img">
+                        <img class="tab-text-img1" src="img/kids/kids-icon/esports.svg" alt="キッズプログラム画像">
+                        <img class="tab-text-img2" src="img/kids/kids-img/esports.jpg" alt="キッズプログラム画像">
+                    </div>
+                </div>
+
+                <label>
+                    <input type="radio" name="tab-1">
+                    GR車<br>ピット体験
+                </label>
+                <div class="tab-text">
+                    <p class="tab-text-title">ここでしかできないピット体験！</p>
+                    <p class="tab-text-subtitle">～ レースの裏側を体で感じる特別な時間 ～</p>
+                    <div class="tab-text-detail">
+                        <p>レースの最前線で行われるピット作業を体感できる、臨場感あふれる特別プログラム「GR車のピット体験」。普段は見ることのできないレーシングチームの裏側に入り込み、タイヤ交換や車両チェックといった作業を間近で体験することができます。
+                        </p>
+                        <p>限られた時間の中で正確かつスピーディーに作業を行うピットクルーの動きは、まさに職人技。その一連の流れを体験することで、モータースポーツにおけるチームワークの重要性や、1秒を争う世界の緊張感を肌で感じることができます。
+                        </p>
+                        <p>また、実際のGR車を目の前にすることで、迫力や存在感をダイレクトに体感できるのも大きな魅力。クルマ好きはもちろん、初めて触れる方でも楽しめる、非日常の体験がここにあります。レースの裏側を知ることで、観る楽しさがさらに深まる特別な時間をお届けします。
+                        </p>
+                    </div>
+                    <div class="tab-text-img">
+                        <img class="tab-text-img1" src="img/kids/kids-icon/car.svg" alt="キッズプログラム画像">
+                        <img class="tab-text-img2" src="img/kids/kids-img/car.jpg" alt="キッズプログラム画像">
+                    </div>
+                </div>
+
+                <label>
+                    <input type="radio" name="tab-1">
+                    その他
+                </label>
+                <div class="tab-text">
+                    <p class="tab-text-title">安心して楽しむために</p>
+                    <p class="tab-text-subtitle">みんなで守って 楽しい1日にしよう！</p>
+                    <div class="tab-text-detail-other">
+                        <ul class="detail-other-list">
+                            <li>
+                                <p class="detail-other-title">&#9632; &nbsp; 持ち物について</p>
+                                <ul class="detail-other-text">
+                                    <li>&nbsp; 動きやすい服と靴</li>
+                                    <li>&nbsp; タオル</li>
+                                    <li>&nbsp; 帽子があると安心</li>
+                                    <li>&nbsp; 一番大切なのは「楽しむ気持ち！」</li>
+                                </ul>
+                            </li>
+                            <li>
+                                <p class="detail-other-title">&#9632; &nbsp; 飲み物・休憩</p>
+                                <ul class="detail-other-text">
+                                    <li>&nbsp; 給水所があります</li>
+                                    <li>&nbsp; 疲れたら無理せず休もう！</li>
+                                </ul>
+                            </li>
+                            <li>
+                                <p class="detail-other-title">&#9632; &nbsp; みんなで楽しくするために</p>
+                                <ul class="detail-other-text">
+                                    <li>&nbsp; ゴミはきちんと捨てよう！</li>
+                                    <li>&nbsp; みんなでなかよく！</li>
+                                    <li>&nbsp; 笑顔で楽しい1日にしよう！</li>
+                                </ul>
+                            </li>
+                            <li>
+                                <p class="detail-other-title">&#9632; &nbsp; 遊ぶときのお約束</p>
+                                <ul class="detail-other-text">
+                                    <li>&nbsp; 走るときはまわりをよく見よう！</li>
+                                    <li>&nbsp; 順番を守って、なかよく遊ぼう！</li>
+                                    <li>&nbsp; 困ったときはスタッフに声をかけよう！</li>
+                                </ul>
+                            </li>
+                            <li>
+                                <p class="detail-other-title">&#9632; &nbsp; 赤ちゃんといっしょの方へ</p>
+                                <ul class="detail-other-text">
+                                    <li>&nbsp; おむつ交換や授乳スペースがあります。</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                        <div class="tab-text-img">
+                            <img class="tab-text-img1" src="img/kids/kids-icon/others.svg" alt="キッズプログラム画像">
+                            <img class="tab-text-img2" src="img/kids/kids-icon/others2.svg" alt="キッズプログラム画像">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- slick -->
+            <ul class="slide-items">
+                <li><img src="img/kids/kids-slider/kids-slider1.jpg" alt="キッズプロフラム画像"></li>
+                <li><img src="img/kids/kids-slider/kids-slider2.jpg" alt="キッズプロフラム画像"></li>
+                <li><img src="img/kids/kids-slider/kids-slider3.jpg" alt="キッズプロフラム画像"></li>
+                <li><img src="img/kids/kids-slider/kids-slider4.jpg" alt="キッズプロフラム画像"></li>
+                <li><img src="img/kids/kids-slider/kids-slider5.jpg" alt="キッズプロフラム画像"></li>
+                <li><img src="img/kids/kids-slider/kids-slider6.jpg" alt="キッズプロフラム画像"></li>
+                <li><img src="img/kids/kids-slider/kids-slider7.jpg" alt="キッズプロフラム画像"></li>
+            </ul>
+
+        </section>
+
+        <!-- 地元グルメ＆マルシェ -->
+        <section id="localfood" class="localfood wrapper">
+            <h3 class="section-title">地元グルメ＆マルシェ</h3>
+            <h4 class="section-subtitle">地元農家の新鮮な野菜が集まる。<br class="br-subtitle-500">地域の特色あるものに出会える。</h4>
+
+
+            <ul class="localfood-inner">
+                <li class="slide localfood-inner-left">
+                    <img class="inner-img" src="img/gourmet&marche/gourmet&marche1.jpeg" alt="新鮮な野菜">
+                    <div class="inner-text">
+                        <p class="localfood-title">新鮮な野菜</p>
+                        <p class="localfood-text">地元で採れた新鮮な野菜を、その場で購入できるマルシェコーナー。
+                            朝採れの旬野菜を中心に、スーパーではなかなか出会えない珍しい品種や、農家こだわりの一品も並びます。
+                            生産者の顔が見える安心感と、素材本来の美味しさを感じられるのが魅力。ぜひ手に取って、地域の恵みを味わってください。
+                        </p>
+                    </div>
+                </li>
+                <li class="slide localfood-inner-right">
+                    <img class="inner-img" src="img/gourmet&marche/gourmet&marche2.jpeg" alt="五平餅">
+                    <div class="inner-text">
+                        <p class="localfood-title">五平餅</p>
+                        <p class="localfood-text">中部地方を代表する郷土料理「五平餅」を、香ばしく焼き上げてご提供。
+                            炭火でじっくり焼いたお餅に、甘辛い味噌ダレをたっぷり絡めた一品は、どこか懐かしくもクセになる味わいです。
+                            外はこんがり、中はもちもちの食感が楽しめるのも魅力。食べ歩きにもぴったりな、イベントならではの定番グルメをぜひご賞味ください。
+                        </p>
+                    </div>
+                </li>
+            </ul>
+
+        </section>
+
+
+
+        <!-- キッチンカー -->
+        <section id="kitchencar" class="kitchencar wrapper">
+            <h3 class="section-title">キッチンカー</h3>
+            <h4 class="section-subtitle">人気グルメが勢揃い、自由に楽しむフードエリア</h4>
+
+            <ul class="kitchencar-list">
+                <!-- 1件目 -->
+                <li>
+                    <div class="kitchencar-content-img  js-open-modal">
+                        <img src="img/kitchencar/kitchencar1.jpg" alt="キッチンカー">
+                        <p class="kitchencar-name">ラーメン</p>
+                    </div>
+                    <div class="kitchencar-modal-overlay js-modal">
+                        <div class="kitchencar-modal-container">
+                            <div class="kitchencar-modal-content">
+                                <div class="kitchencar-modal-header">
+                                    <button class="kitchencar-modal-close js-close-kitchencar-modal">
+                                        <span class="close-icon">✖</span>
+                                        <span class="close-text">close</span>
+                                    </button>
+                                </div>
+                                <div class="kitchencar-modal-body">
+                                    <p class="kitchencar-modal-title">爆速ラーメン「雷神」</p>
+                                    <p class="kitchencar-modal-time">営業開始 10:00～</p>
+                                    <p class="kitchencar-modal-text">
+                                        濃厚スープと特製麺が絡み合う、本格派ラーメンを提供。威年と仕様のスピード提供で、待ち時間を抑えながらも味は妥協無し。パンチの効いた一杯は、がっつり食べたい方におすすめです。
+                                    </p>
+                                    <a class="kitchencar-modal-sns" href="https://www.facebook.com/" target="_blank">
+                                        <img src="img/sns/sns1.svg" alt="sns">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <!-- 2件目 -->
+                <li>
+                    <div class="kitchencar-content-img  js-open-modal">
+                        <img src="img/kitchencar/kitchencar2.jpg" alt="キッチンカー">
+                        <p class="kitchencar-name">唐揚げ</p>
+                    </div>
+                    <div class="kitchencar-modal-overlay js-modal">
+                        <div class="kitchencar-modal-container">
+                            <div class="kitchencar-modal-content">
+                                <div class="kitchencar-modal-header">
+                                    <button class="kitchencar-modal-close js-close-kitchencar-modal">
+                                        <span class="close-icon">✖</span>
+                                        <span class="close-text">close</span>
+                                    </button>
+                                </div>
+                                <div class="kitchencar-modal-body">
+                                    <p class="kitchencar-modal-title">からあげ番長</p>
+                                    <p class="kitchencar-modal-time">販売開始： 10:00～</p>
+                                    <p class="kitchencar-modal-text">
+                                        外はカリッと中はジューシーな特製から揚げ専門店。秘伝のタレに漬け込んだ鶏肉は、ひと口食べればやみつきに。お子様から大人まで楽しめる、王道の人気メニューです。
+                                    </p>
+
+                                    <a class="kitchencar-modal-sns" href="https://www.instagram.com/" target="_blank">
+                                        <img src="img/sns/sns3.svg" alt="sns">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <!-- 3件目 -->
+                <li>
+                    <div class="kitchencar-content-img  js-open-modal">
+                        <img src="img/kitchencar/kitchencar3.jpg" alt="キッチンカー">
+                        <p class="kitchencar-name">タコス</p>
+                    </div>
+                    <div class="kitchencar-modal-overlay js-modal">
+                        <div class="kitchencar-modal-container">
+                            <div class="kitchencar-modal-content">
+                                <div class="kitchencar-modal-header">
+                                    <button class="kitchencar-modal-close js-close-kitchencar-modal">
+                                        <span class="close-icon">✖</span>
+                                        <span class="close-text">close</span>
+                                    </button>
+                                </div>
+                                <div class="kitchencar-modal-body">
+                                    <p class="kitchencar-modal-title">STREET TACOS「EL SOL」</p>
+                                    <p class="kitchencar-modal-time">販売開始： 10:00～</p>
+                                    <p class="kitchencar-modal-text">
+                                        本場仕込みのスパイスと新鮮な具材を使用したタコス専門店。香ばしいトルティーヤに包まれたジューシーな味わいが特徴で、片手で気軽に楽しめるのも魅力。食べ歩きにもぴったりの一品です。
+                                    </p>
+
+                                    <a class="kitchencar-modal-sns" href="https://www.facebook.com/" target="_blank">
+                                        <img src="img/sns/sns1.svg" alt="sns">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <!-- 4件目 -->
+                <li>
+                    <div class="kitchencar-content-img  js-open-modal">
+                        <img src="img/kitchencar/kitchencar4.jpg" alt="キッチンカー">
+                        <p class="kitchencar-name">カレー</p>
+                    </div>
+                    <div class="kitchencar-modal-overlay js-modal">
+                        <div class="kitchencar-modal-container">
+                            <div class="kitchencar-modal-content">
+                                <div class="kitchencar-modal-header">
+                                    <button class="kitchencar-modal-close js-close-kitchencar-modal">
+                                        <span class="close-icon">✖</span>
+                                        <span class="close-text">close</span>
+                                    </button>
+                                </div>
+                                <div class="kitchencar-modal-body">
+                                    <p class="kitchencar-modal-title">スパイス工房「極みカレー」</p>
+                                    <p class="kitchencar-modal-time">販売開始： 10:30～</p>
+                                    <p class="kitchencar-modal-text">
+                                        数種類のスパイスを独自配合した、香り高い本格カレー。じっくり煮込んだコク深い味わいは、一度食べたらクセになる美味しさ。大人から子どもまで楽しめる万能グルメです。
+                                    </p>
+
+                                    <a class="kitchencar-modal-sns" href="https://twitter.com/" target="_blank">
+                                        <img src="img/sns/sns2.svg" alt="sns">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <!-- 5件目 -->
+                <li>
+                    <div class="kitchencar-content-img  js-open-modal">
+                        <img src="img/kitchencar/kitchencar5.jpg" alt="キッチンカー">
+                        <p class="kitchencar-name">ハンバーガー</p>
+                    </div>
+                    <div class="kitchencar-modal-overlay js-modal">
+                        <div class="kitchencar-modal-container">
+                            <div class="kitchencar-modal-content">
+                                <div class="kitchencar-modal-header">
+                                    <button class="kitchencar-modal-close js-close-kitchencar-modal">
+                                        <span class="close-icon">✖</span>
+                                        <span class="close-text">close</span>
+                                    </button>
+                                </div>
+                                <div class="kitchencar-modal-body">
+                                    <p class="kitchencar-modal-title">BURGER GARAGE</p>
+                                    <p class="kitchencar-modal-time">販売開始： 11:00～</p>
+                                    <p class="kitchencar-modal-text">
+                                        肉厚パティと特製ソースが決め手のボリューム満点ハンバーガー。豪快にかぶりつく満足感はイベントならでは。食べ応え抜群で、しっかりお腹を満たしたい方におすすめです。
+                                    </p>
+
+                                    <a class="kitchencar-modal-sns" href="https://www.instagram.com/" target="_blank">
+                                        <img src="img/sns/sns3.svg" alt="sns">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <!-- 6件目 -->
+                <li>
+                    <div class="kitchencar-content-img  js-open-modal">
+                        <img src="img/kitchencar/kitchencar6.jpg" alt="キッチンカー">
+                        <p class="kitchencar-name">カフェ</p>
+                    </div>
+                    <div class="kitchencar-modal-overlay js-modal">
+                        <div class="kitchencar-modal-container">
+                            <div class="kitchencar-modal-content">
+                                <div class="kitchencar-modal-header">
+                                    <button class="kitchencar-modal-close js-close-kitchencar-modal">
+                                        <span class="close-icon">✖</span>
+                                        <span class="close-text">close</span>
+                                    </button>
+                                </div>
+                                <div class="kitchencar-modal-body">
+                                    <p class="kitchencar-modal-title">CAFE DRIVE</p>
+                                    <p class="kitchencar-modal-time">販売開始： 9:00～</p>
+                                    <p class="kitchencar-modal-text">
+                                        こだわりの豆から淹れる本格コーヒーとスイーツを提供。イベントの盛り上がりを味わいながら、ほっと一息つける癒しの空間です。朝のスタートや休憩タイムにぴったりの一杯をどうぞ。
+                                    </p>
+
+                                    <a class="kitchencar-modal-sns" href="https://www.instagram.com/" target="_blank">
+                                        <img src="img/sns/sns3.svg" alt="sns">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+
+        </section>
+
+
+        <!-- 後夜祭 -->
+        <section id="night" class="nightfes wrapper">
+            <div class="border">
+                <div class="border-inner">
+                    <h3 class="section-title">後夜祭</h3>
+                    <h4 class="section-subtitle">音・光・熱狂で<br class="br-subtitle-768">締めくくる一日のクライマックス。<br
+                            class="br-subtitle-890">日が落ちて本当の祭りが始まる。</h4>
+
+                    <div class="nightfes-inner">
+                        <ul>
+                            <li class="nightfes-inner-item color-red">
+                                <h4 class="nightfes-inner-item-title">HIPHOP盆踊り</h4>
+                                <div class="nightfes-inner-item-text">
+                                    <p>伝統的な盆踊りにHIPHOPのリズムを融合させた、新感覚の参加型コンテンツ。誰でも気軽に参加できる振り付けとノリの良い音楽で、会場全体が一体となって盛り上がります。
+                                    </p>
+                                    <p>世代を問わず楽しめるスタイルで、初めての方でもすぐに輪の中へ。音と動きが交差する、ここだけの特別な体験をぜひ体感してください。</p>
+
+                                </div>
+                                <img src="img/festival/festival1.jpg" alt="後夜祭">
+                            </li>
+                            <li class="nightfes-inner-item color-yellow">
+                                <h4 class="nightfes-inner-item-title">花火大会</h4>
+                                <div class="nightfes-inner-item-text">
+                                    <p>イベントのクライマックスを飾る、迫力満点の花火大会。夜空に広がる光と音の演出が、会場全体を包み込みます。一日の締めくくりにふさわしい感動的なひとときは、忘れられない思い出に。
+                                    </p>
+                                    <p>音楽や歓声とともに打ち上がる花火を眺めながら、特別な夜をお楽しみください。</p>
+                                </div>
+                                <img src="img/festival/festival2.jpg" alt="後夜祭">
+
+                            </li>
+                            <li class="nightfes-inner-item color-red">
+                                <h4 class="nightfes-inner-item-title">BINGO大会</h4>
+                                <div class="nightfes-inner-item-text">
+                                    <p>豪華景品が当たるチャンスがある、大人気の参加型イベント。番号が読み上げられるたびに高まる期待感と、リーチからビンゴまでのドキドキ感は格別です。</p>
+                                    <p>誰でも気軽に参加できるので、家族や友人と一緒に盛り上がること間違いなし。運とタイミングを味方につけて、ぜひビンゴを狙ってください。</p>
+                                </div>
+                                <img src="img/festival/festival3.jpg" alt="後夜祭">
+
+                            </li>
+                            <li class="nightfes-inner-item color-yellow">
+                                <h4 class="nightfes-inner-item-title">出店</h4>
+                                <div class="nightfes-inner-item-text">
+                                    <p>お祭り気分をさらに盛り上げる、バラエティ豊かな出店が登場。ゲームや軽食、ちょっとした遊びまで、子どもから大人まで楽しめる内容が揃います。</p>
+                                    <p>にぎやかな雰囲気の中で、思わず立ち寄りたくなる楽しさが満載。夜ならではの活気とともに、お祭りの雰囲気を感じてください。</p>
+                                </div>
+                                <img src="img/festival/festival4.jpg" alt="後夜祭">
+
+                            </li>
+                            <li class="nightfes-inner-item color-red">
+                                <h4 class="nightfes-inner-item-title">キッチンカー</h4>
+                                <div class="nightfes-inner-item-text">
+                                    <p>夜の会場を彩るキッチンカーでは、昼とはまた違った雰囲気の中でグルメを楽しめます。ライトアップされた空間で味わう料理は、より一層、特別感も感じられます。</p>
+                                    <p>食べ歩きはもちろん、仲間とゆったり過ごす時間にもぴったりです。お気に入りのメニューを見つけて、夜のイベントを心ゆくまで満喫してください。</p>
+                                </div>
+                                <img src="img/festival/festival5.jpg" alt="後夜祭">
+
+                            </li>
+                        </ul>
+                    </div>
+
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- 会場マップ -->
+        <section id="map" class="map">
+            <h3 class="section-title">会場マップ</h3>
+            <h4 class="section-subtitle">イベント会場の詳しい場所をご確認ください。</h4>
+            <div class="map-img wrapper">
+                <!-- pc用 -->
+                <img class="map-img-pc" src="img/areamap/map-pc.jpg" alt="会場マップ">
+                <!-- sp用 -->
+                <img class="map-img-sp" src="img/areamap/map-sp.jpg" alt="会場マップ">
+            </div>
+        </section>
+
+        <!-- アクセス -->
+        <section id="access" class="access wrapper">
+            <h3 class="section-title">アクセス</h3>
+            <h4 class="section-subtitle">車でも電車でもスムーズに会場へお越しいただけます。</h4>
+
+            <div class="access-inner">
+                <!--Googlemap -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d208792.38973077116!2d136.92631105!3d35.147115449999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6003709e107b2365%3A0x2a9622d4e8ceb352!2z5oSb55-l55yM5ZCN5Y-k5bGL5biC!5e0!3m2!1sja!2sjp!4v1775234997250!5m2!1sja!2sjp"
+                    height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                <div class="access-inner-text">
+                    <dl>
+                        <!-- 所在地 -->
+                        <dt class="access-address">
+                            <img src="img/access/access-icon1.svg" alt="所在地">
+                            〒450-6001
+                        </dt>
+                        <dd>
+                            <address>
+                                愛知県名古屋市中村区名駅１丁目１
+                            </address>
+                        </dd>
+                        <!-- 電車 -->
+                        <dt class="access-title">
+                            <img src="img/access/access-icon2.svg" alt="電車">
+                            電車でお越しの方へ
+                        </dt>
+                        <dd>
+                            名古屋駅から徒歩1分<br>
+                            名鉄名古屋本線「○○駅」南口 徒歩5分<br>
+                            ○○駅前バス乗り場からシャトルバスで30分
+                        </dd>
+                        <!-- 車 -->
+                        <dt class="access-title">
+                            <img src="img/access/access-icon3.svg" alt="車">
+                            お車でお越しの方へ
+                        </dt>
+                        <dd>
+                            <p>
+                                名古屋高速1号線「XX」出口下車すぐ<br>
+                                中部国際空港連絡道路/県道555号下車15分
+                            </p>
+                            <p class="access-parking">※ 駐車場可能台数 500台</p>
+                        </dd>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <!-- よくある質問 -->
+        <section class="faq wrapper">
+            <a href="faq.html">よくある質問</a> <!-- よくある質問ページに遷移 -->
+        </section>
+
+        <!-- 最新情報＆公式SNS -->
+        <section id="sns" class="sns wrapper">
+            <h3 class="section-title">最新情報&amp;公式SNS</h3>
+            <h4 class="section-subtitle">最新情報や当日の様子をリアルタイムで配信中</h4>
+            <ul class="sns-list">
+                <li><a href="https://www.facebook.com/?locale=ja_JP" target="_blank"><img src="img/sns/sns1.svg"
+                            alt=""></a></li>
+                <li><a href="https://x.com/?lang=ja" target="_blank"><img src="img/sns/sns2.svg" alt=""></a></li>
+                <li><a href="https://www.instagram.com/?hl=ja" target="_blank"><img src="img/sns/sns3.svg" alt=""></a>
+                </li>
+                <li><a href="https://www.line.me/ja/" target="_blank"><img src="img/sns/sns4.svg" alt=""></a></li>
+            </ul>
+        </section>
+
+        <section id="partner" class="partner wrapper">
+            <h3 class="section-title">協力・協賛企業</h3>
+            <h4 class="section-subtitle">多くのみなさまのご支援で実現しております。</h4>
+            <ul class="partner-list">
+                <li>
+                    <p>調整中</p>
+                </li>
+                <li>
+                    <p>調整中</p>
+                </li>
+                <li>
+                    <p>調整中</p>
+                </li>
+                <li>
+                    <p>調整中</p>
+                </li>
+                <li>
+                    <p>調整中</p>
+                </li>
+                <li>
+                    <p>調整中</p>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <a class="footer-logo" href="index.html"><img src="img/logo/logo2.svg" alt="ロゴ画像"></a>
+        <small>&copy; 2026 GR CAR FES</small>
+    </footer>
+
+    <div class="mv-contact-badge sp-only">
+        <a href="#" class="round-button">
+            <p class="text-top">お問い合わせは</p>
+            <p class="text-large">LINE<small>まで</small></p>
+
+            <div class="contact-background" aria-hidden="true">
+                <div class="arrow-container">
+                    <span class="clipped-arrow"></span>
+                    <span class="clipped-arrow"></span>
+                    <span class="clipped-arrow"></span>
+                </div>
+            </div>
+        </a>
+    </div>
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
